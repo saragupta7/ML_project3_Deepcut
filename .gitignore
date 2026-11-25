@@ -1,0 +1,6 @@
+data/
+*.npy
+*.npz
+*.ipynb_checkpoints/
+# Kaggle submissions
+submission*.csv
